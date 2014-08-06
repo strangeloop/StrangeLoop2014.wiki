@@ -31,3 +31,9 @@ Unsession Template - copy this below and modify
 * **Description:** This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
 * **Interest (name or twitter):** Phil Freeman, [@rtfeldman](https://twitter.com/rtfeldman)
 
+<a name="STL Docker: CoreOS/Docker Discussion"/>
+## Title 
+
+* **Hosted by:** Steven Borrelli (@stevendborrelli)
+* **Description:** We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
+* **Interest (name or twitter):** Steven Borrelli @stevendborrelli
