@@ -32,7 +32,7 @@ Unsession Template - copy this below and modify
 * **Interest (name or twitter):** Phil Freeman, [@rtfeldman](https://twitter.com/rtfeldman)
 
 <a name="STL Docker: CoreOS/Docker Discussion"/>
-## Title 
+## CoreOS/Docker (STL Docker) 
 
 * **Hosted by:** Steven Borrelli (@stevendborrelli)
 * **Description:** We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
