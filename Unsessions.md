@@ -1,0 +1,33 @@
+This wiki page is for suggestions for Strange Loop 2014 "Unsessions". We work hard at Strange Loop to put on a great program but sometimes there are topics that just don't make it to the schedule. During the conference we'll have several rooms reserved for sessions planned by YOU.
+
+* When: Thursday Sept 19th, 7-10 pm (in 60 min slots)
+* Where: Union Station DoubleTree, rooms TBA
+* Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
+
+Please add topics below and note your interest. We plan to schedule rooms and times by interest, so sessions without as much interest may not fit!
+
+Unsession Template - copy this below and modify
+
+<a name="topic"/>
+## Title 
+
+* **Hosted by:** host (@twitter)
+* **Description:** description!
+* **Interest (name or twitter):** add your name or Twitter ID here
+
+## Unsessions
+
+<a name="logic"/>
+### Logic/Declarative Programming Birds Of a Feather (BOF)
+
+* **Hosted by:** Anne Ogborn (@AnnieTheObscure)
+* **Description:** Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
+* **Interest (name or twitter):** Anne Ogborn, Michael Hendricks, Torbjörn Lager, Chris Martens, Phil Freeman
+
+<a name="purescript"/>
+## PureScript Tutorial/Discussion
+
+* **Hosted by:** Phil Freeman (@paf31)
+* **Description:** This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
+* **Interest (name or twitter):** Phil Freeman
+
