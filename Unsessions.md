@@ -8,20 +8,22 @@ Please add topics below and note your interest. We plan to schedule rooms and ti
 
 Unsession Template - copy this below and modify
 
+```markdown
 <a name="topic"/>
 ## Title 
 
-* **Hosted by:** host (@twitter)
-* **Description:** description!
-* **Interest (name or twitter):** add your name or Twitter ID here
+* __Hosted by:__ host name ( [![Github: @github][github-logo]](https://github.com/github), [![Twitter: @twitter][twitter-logo]](https://twitter.com/twitter) )
+* __Description:__ description!
+* __Interest:__
+```
 
 ## Unsessions
 
 <a name="logic"/>
 ### Logic/Declarative Programming Birds Of a Feather (BOF)
 
-* **Hosted by:** Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
-* **Description:** Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
+* __Hosted by:__ Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
+* __Description:__ Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
 * __Interest:__
   * Michael Hendricks
   * Torbjörn Lager
@@ -31,9 +33,9 @@ Unsession Template - copy this below and modify
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
 
-* **Hosted by:** Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
-* **Description:** This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
-* __Interest (name or twitter):__
+* __Hosted by:__ Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
+* __Description:__ This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
+* __Interest:__
   * Richard Feldman ( [![Github: @rtfeldman][github-logo]](https://github.com/rtfeldman), [![Twitter: @rtfeldman][twitter-logo]](https://twitter.com/rtfeldman) )
   * vijay ( [![Github: @cvsekhar][github-logo]](https://github.com/cvsekhar), [![Twitter: @cvsekhar][twitter-logo]](https://twitter.com/cvsekhar) )
   * Seth Tisue ( [![Github: @SethTisue][github-logo]](https://github.com/SethTisue), [![Twitter: @SethTisue][twitter-logo]](https://twitter.com/SethTisue) )
@@ -43,8 +45,8 @@ Unsession Template - copy this below and modify
 <a name="STL Docker: CoreOS/Docker Discussion"/>
 ## CoreOS/Docker (STL Docker) 
 
-* **Hosted by:** Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
-* **Description:** We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
+* __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
+* __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * __Interest (name or twitter):__
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
