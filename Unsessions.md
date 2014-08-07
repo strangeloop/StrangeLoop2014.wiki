@@ -22,21 +22,30 @@ Unsession Template - copy this below and modify
 
 * **Hosted by:** Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
 * **Description:** Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
-* **Interest (name or twitter):** Michael Hendricks, Torbjörn Lager, Chris Martens, Phil Freeman
+* __Interest:__
+  * Michael Hendricks
+  * Torbjörn Lager
+  * Chris Martens
+  * Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
 
 * **Hosted by:** Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
 * **Description:** This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
-* **Interest (name or twitter):** Richard Feldman ( [![Github: @rtfeldman][github-logo]](https://github.com/rtfeldman), [![Twitter: @rtfeldman][twitter-logo]](https://twitter.com/rtfeldman) ), vijay, Seth Tisue ( [![Github: @SethTisue][github-logo]](https://github.com/SethTisue), [![Twitter: @SethTisue][twitter-logo]](https://twitter.com/SethTisue) ), Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra), [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
+* __Interest (name or twitter):__
+  * Richard Feldman ( [![Github: @rtfeldman][github-logo]](https://github.com/rtfeldman), [![Twitter: @rtfeldman][twitter-logo]](https://twitter.com/rtfeldman) )
+  * vijay ( [![Github: @cvsekhar][github-logo]](https://github.com/cvsekhar), [![Twitter: @cvsekhar][twitter-logo]](https://twitter.com/cvsekhar) )
+  * Seth Tisue ( [![Github: @SethTisue][github-logo]](https://github.com/SethTisue), [![Twitter: @SethTisue][twitter-logo]](https://twitter.com/SethTisue) )
+  * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
+[![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
 
 <a name="STL Docker: CoreOS/Docker Discussion"/>
 ## CoreOS/Docker (STL Docker) 
 
 * **Hosted by:** Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
 * **Description:** We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
-* **Interest (name or twitter):**
+* __Interest (name or twitter):__
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
