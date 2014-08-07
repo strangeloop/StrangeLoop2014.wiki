@@ -47,7 +47,10 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
-* __Interest (name or twitter):__
+* __Interest:__
+
+
+
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
