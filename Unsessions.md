@@ -29,6 +29,7 @@ Unsession Template - copy this below and modify
   * Torbjörn Lager
   * Chris Martens
   * Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
+  * Daira Hopwood (@daira)
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
