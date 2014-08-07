@@ -29,7 +29,7 @@ Unsession Template - copy this below and modify
 
 * **Hosted by:** Phil Freeman (@paf31)
 * **Description:** This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
-* **Interest (name or twitter):** Phil Freeman, [@rtfeldman](https://twitter.com/rtfeldman), vijay, Seth Tisue [@SethTisue](https://twitter.com/SethTisue), Michael Ficarra ( [![Github: @michaelficarra](https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67)](https://github.com/michaelficarra), [![Twitter: @jspedant](https://g.twimg.com/twitter-bird-16x16.png)](https://twitter.com/jspedant) )
+* **Interest (name or twitter):** Phil Freeman, [@rtfeldman](https://twitter.com/rtfeldman), vijay, Seth Tisue [@SethTisue](https://twitter.com/SethTisue), Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra), [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
 
 <a name="STL Docker: CoreOS/Docker Discussion"/>
 ## CoreOS/Docker (STL Docker) 
@@ -37,3 +37,6 @@ Unsession Template - copy this below and modify
 * **Hosted by:** Steven Borrelli (@stevendborrelli)
 * **Description:** We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * **Interest (name or twitter):** Steven Borrelli @stevendborrelli
+
+[github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
+[twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
