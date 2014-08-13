@@ -50,7 +50,12 @@ Unsession Template - copy this below and modify
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * __Interest:__
 
+<a name="Compositional Programming"/>
+## Compositional Programming 
 
+* __Hosted by:__ Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
+* __Description:__ How to fully leverage Functional Programming through various forms of composition, both functions and data. With examples from a Clojure-to-C compiler that I'm building. Discussion about how break problems down with an eye towards composing a solution that is correct by design.
+* __Interest:__
 
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
