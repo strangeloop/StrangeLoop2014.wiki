@@ -30,6 +30,7 @@ Unsession Template - copy this below and modify
   * Chris Martens
   * Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
   * Daira Hopwood ( [![Github: @daira][github-logo]](https://github.com/daira), [![Twitter: @DairaHopwood][twitter-logo]](https://twitter.com/DairaHopwood) )
+  * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -49,6 +50,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * __Interest:__
+  * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
 
 <a name="compositional"/>
 ## Compositional Programming 
