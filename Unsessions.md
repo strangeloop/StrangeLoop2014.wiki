@@ -43,14 +43,14 @@ Unsession Template - copy this below and modify
   * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
 
-<a name="STL Docker: CoreOS/Docker Discussion"/>
+<a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
 
 * __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * __Interest:__
 
-<a name="Compositional Programming"/>
+<a name="compositional"/>
 ## Compositional Programming 
 
 * __Hosted by:__ Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
