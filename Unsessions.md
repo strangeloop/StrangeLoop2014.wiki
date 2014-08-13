@@ -52,7 +52,7 @@ Unsession Template - copy this below and modify
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
 * __Interest:__
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
-  * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg)
+  * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
 
 <a name="compositional"/>
 ## Compositional Programming 
