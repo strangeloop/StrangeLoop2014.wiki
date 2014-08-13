@@ -31,6 +31,7 @@ Unsession Template - copy this below and modify
   * Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
   * Daira Hopwood ( [![Github: @daira][github-logo]](https://github.com/daira), [![Twitter: @DairaHopwood][twitter-logo]](https://twitter.com/DairaHopwood) )
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
+  * Fogus
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
