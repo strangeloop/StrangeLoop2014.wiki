@@ -93,14 +93,13 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Leo Meyerovich ( [![Github: @lmeyerov][github-logo]](https://github.com/lmeyerov), [![Twitter: @lmeyerov][twitter-logo]](https://twitter.com/lmeyerov) )
 * __Description:__ 
-
-This unsession is about where we need to go and how we're getting there. The gulf between D3 and Excel on a laptop vs. the possibilities we envision in movies like Minority Report is huge. However, maybe not for long. A wave of data viz platforms is emerging that is taking advantage of shifts in hardware and software:
+The gulf between D3 and Excel on a laptop vs. the possibilities we envision in movies like Minority Report is huge. However, maybe not for long. A wave of data viz platforms is emerging that is taking advantage of shifts in hardware and software. Please bring/share your favorite examples, like:
     * Render Farms and Cloud Streaming: at Graphistry, we build web-based interactions with magnitudes bigger datasets by running in GPU clusters and streaming into the browser, real-time.
     * 3D Peripherals: Oculus, LeapMotion, and ideas like holographic projections are bringing 3d/physical views interactions into the home.
     * Machine Learning: Ayasdi is effectively an interface to machine learning algorithms, and smart visualizations of big data sets use techniques like clustering.
     * Composition and Programming: Tableau pioneered the relational view of data visualization and systems like D3, Vega, and dataflow programming connect them to concepts in programming languages. Furthermore, at last year's Strange Loop, I showed examples of how [program synthesis](http://www.infoq.com/presentations/dsl-visualization) can change how we approach each programming task.
 
-Bring & share your favorite visualization / tool!
+
 
 * __Interest:__
 
