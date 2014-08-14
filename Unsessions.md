@@ -42,6 +42,7 @@ Unsession Template - copy this below and modify
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
   * Ryan Fowler ( [![Github: @ryfow][github-logo]](https://github.com/ryfow), [![Twitter: @fowlafowla] [twitter-logo]](https://twitter.com/fowlafowla) ) 
+  * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -65,6 +66,7 @@ Unsession Template - copy this below and modify
 * __Interest:__
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
+  * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
 
 <a name="compositional"/>
 ## Compositional Programming 
