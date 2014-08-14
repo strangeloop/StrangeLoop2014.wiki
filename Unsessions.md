@@ -88,5 +88,19 @@ Unsession Template - copy this below and modify
 * Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
 
 
+<a name="topic"/>
+## Future of Data Viz: Mixing Hardware, Math, and Programming Languages
+
+* __Hosted by:__ Leo Meyerovich ( [![Github: @lmeyerov][github-logo]](https://github.com/lmeyerov), [![Twitter: @lmeyerov][twitter-logo]](https://twitter.com/lmeyerov) )
+* __Description:__ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in movies like Minority Report is huge. However, maybe not long. A wave of data viz platforms is emerging that is taking advantage of shifts in hardware and software:
+    * Render Farms and Cloud Streaming: at Graphistry, we build web-based interactions with magnitudes bigger datasets by running in GPU clusters and streaming into the browser, real-time.
+    * 3D Peripherals: Oculus, LeapMotion, and ideas like holographic projections are bringing 3d/physical views interactions into the home.
+    * Machine Learning: Ayasdi is effectively an interface to machine learning algorithms, and smart visualizations of big data sets use techniques like clustering.
+    * Composition: Tableau pioneered the relational view of data visualization and systems like D3, Vega, and dataflow programming connect them to concepts in programming languages
+This unsession is about where we need to go and how we're getting there. Bring your favorite visualization!
+
+* __Interest:__
+
+
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
