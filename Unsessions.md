@@ -25,7 +25,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
 * __Description:__ Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
 * __Interest:__
-  * Michael Hendricks
+  * Michael Hendricks( [![Github: @Anniepoo][github-logo]](https://github.com/mndrix), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/mndrix) )
   * Torbjörn Lager
   * Chris Martens
   * Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
