@@ -55,6 +55,7 @@ Unsession Template - copy this below and modify
   * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
   * Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
+  * Jason Bertsche ( [![Github: @TheBizzle][github-logo]](https://github.com/TheBizzle) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
