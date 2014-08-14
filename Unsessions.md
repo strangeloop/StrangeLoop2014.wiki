@@ -33,7 +33,7 @@ Unsession Template - copy this below and modify
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Fogus
 
-<a name="Mesos"/>
+<a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
 
 * __Hosted by:__ Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
