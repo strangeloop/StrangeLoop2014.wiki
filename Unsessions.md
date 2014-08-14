@@ -70,6 +70,7 @@ Unsession Template - copy this below and modify
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
+  * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
 
 <a name="compositional"/>
 ## Compositional Programming 
