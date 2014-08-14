@@ -41,6 +41,7 @@ Unsession Template - copy this below and modify
 * __Interest:__
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
+  * Ryan Fowler ( [![Github: @ryfow][github-logo]](https://github.com/ryfow), [![Twitter: @fowlafowla] [twitter-logo]](https://twitter.com/fowlafowla) ) 
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
