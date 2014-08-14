@@ -44,6 +44,7 @@ Unsession Template - copy this below and modify
   * Ryan Fowler ( [![Github: @ryfow][github-logo]](https://github.com/ryfow), [![Twitter: @fowlafowla] [twitter-logo]](https://twitter.com/fowlafowla) ) 
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
+  * Joe Athman ( [![Github: @jjathman][github-logo]](https://github.com/jjathman), [![Twitter: @jjathman][twitter-logo]](https://twitter.com/jjathman) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
