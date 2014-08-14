@@ -1,6 +1,6 @@
 This wiki page is for suggestions for Strange Loop 2014 "Unsessions". We work hard at Strange Loop to put on a great program but sometimes there are topics that just don't make it to the schedule. During the conference we'll have several rooms reserved for sessions planned by YOU.
 
-* When: Thursday Sept 19th, 7-10 pm (in 60 min slots)
+* When: Thursday Sept 18th, 7-10 pm (in 60 min slots)
 * Where: Union Station DoubleTree, rooms TBA
 * Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
 
