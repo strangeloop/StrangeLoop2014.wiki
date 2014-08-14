@@ -89,7 +89,7 @@ Unsession Template - copy this below and modify
 
 
 <a name="topic"/>
-## The Future of Data Viz: Mixing Hardware, Math, and Programming Languages
+## The Future of Data Viz
 
 * __Hosted by:__ Leo Meyerovich ( [![Github: @lmeyerov][github-logo]](https://github.com/lmeyerov), [![Twitter: @lmeyerov][twitter-logo]](https://twitter.com/lmeyerov) )
 * __Description:__ 
