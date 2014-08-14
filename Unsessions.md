@@ -37,7 +37,7 @@ Unsession Template - copy this below and modify
 ## Scaling with Mesos, Docker and Google's Kubernetes
 
 * __Hosted by:__ Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
-* __Description:__ The [death of the fail whale](http://www.wired.com/2013/11/qa-with-chris-fry/) at twitter was Apache Mesos.  The secret weapon of Google was the [Google borg](http://www.wired.com/2013/03/google-borg-twitter-mesos/).  The latest release of [Apache Mesos](http://mesos.apache.org/) has first class support for Docker.  Ken has been working with some of the highest scale companies in Silicon Valley using Mesos and will be discussing and demonstrating how to build for elastic scale.  He will end with a discussion on learnings from Google regarding their decade of lessons learned using linux containers and how that is integrated into their project [Kubernetes](https://github.com/GoogleCloudPlatform/kubernetes).
+* __Description:__ The [death of the fail whale](http://www.wired.com/2013/11/qa-with-chris-fry/) at twitter was Apache Mesos.  The secret weapon of Google was the [Google borg](http://www.wired.com/2013/03/google-borg-twitter-mesos/).  The latest release of [Apache Mesos](http://mesos.apache.org/) has first class support for Docker.  Ken has been working with some of the highest scale companies in Silicon Valley using Mesos and will be discussing and demonstrating how to build for elastic scale.  He will end with a discussion on learnings from Google regarding their decade of lessons learned using linux containers and how that is integrated into their project [Kubernetes](https://github.com/GoogleButtPlatform/kubernetes).
 * __Interest:__
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
@@ -59,6 +59,7 @@ Unsession Template - copy this below and modify
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
   * Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
   * Jason Bertsche ( [![Github: @TheBizzle][github-logo]](https://github.com/TheBizzle) )
+  * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
