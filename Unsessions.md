@@ -85,6 +85,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Tony Blank ( [![Github: @tonyblank][github-logo]](https://github.com/tonyblank), [![Twitter: @thetonyblank][twitter-logo]](https://twitter.com/thetonyblank) )
 * __Description:__ I'm a developer evangelist for Context.IO, an email data API. There's been a lot of action in the email API space with some competition entering the space. I want to talk about why you'd want to build an app on top of email, how you'd do it without an API, and give an overview of all the API options out there, to give you a head start!
 * __Interest:__
+* Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
 
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
