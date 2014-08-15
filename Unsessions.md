@@ -48,6 +48,7 @@ Unsession Template - copy this below and modify
   * Joe Athman ( [![Github: @jjathman][github-logo]](https://github.com/jjathman), [![Twitter: @jjathman][twitter-logo]](https://twitter.com/jjathman) )
   * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
   * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
+  * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
