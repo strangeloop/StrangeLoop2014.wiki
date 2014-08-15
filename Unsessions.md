@@ -45,6 +45,7 @@ Unsession Template - copy this below and modify
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Joe Athman ( [![Github: @jjathman][github-logo]](https://github.com/jjathman), [![Twitter: @jjathman][twitter-logo]](https://twitter.com/jjathman) )
+  * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -71,6 +72,7 @@ Unsession Template - copy this below and modify
   * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
+  * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
 
 <a name="compositional"/>
 ## Compositional Programming 
