@@ -122,3 +122,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Description:__ An informal session on programming in Go for those who're Go-curious but not yet had an opportunity to play as well as those who've already been bitten by the bug. Bring your laptop if you fancy hacking and questions if you want to pick brains in a friendly, supportive environment.
 * __Interest:__
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
+  * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
