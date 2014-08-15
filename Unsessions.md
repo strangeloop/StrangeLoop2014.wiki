@@ -47,6 +47,7 @@ Unsession Template - copy this below and modify
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Joe Athman ( [![Github: @jjathman][github-logo]](https://github.com/jjathman), [![Twitter: @jjathman][twitter-logo]](https://twitter.com/jjathman) )
   * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
+  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -63,6 +64,8 @@ Unsession Template - copy this below and modify
   * Jason Bertsche ( [![Github: @TheBizzle][github-logo]](https://github.com/TheBizzle) )
   * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
+ * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
+
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
@@ -75,6 +78,8 @@ Unsession Template - copy this below and modify
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
+ * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
+
 
 <a name="compositional"/>
 ## Compositional Programming 
@@ -118,3 +123,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Hosted by:__ Eleanor McHugh ( [![Github: @feyeleanor][github-logo]](https://github.com/github), [![Twitter: @feyeleanor][twitter-logo]](https://twitter.com/twitter) )
 * __Description:__ An informal session on programming in Go for those who're Go-curious but not yet had an opportunity to play as well as those who've already been bitten by the bug. Bring your laptop if you fancy hacking and questions if you want to pick brains in a friendly, supportive environment.
 * __Interest:__
+ * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
