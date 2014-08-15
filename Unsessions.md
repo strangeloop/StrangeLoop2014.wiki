@@ -49,6 +49,8 @@ Unsession Template - copy this below and modify
   * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
   * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
+  * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
+
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -67,6 +69,7 @@ Unsession Template - copy this below and modify
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
  * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
+  * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
 
 
 <a name="docker"/>
