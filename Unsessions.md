@@ -106,3 +106,11 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
+
+
+<a name="topic"/>
+## Fun With Go
+
+* __Hosted by:__ Eleanor McHugh ( [![Github: @feyeleanor][github-logo]](https://github.com/github), [![Twitter: @feyeleanor][twitter-logo]](https://twitter.com/twitter) )
+* __Description:__ An informal session on programming in Go for those who're Go-curious but not yet had an opportunity to play as well as those who've already been bitten by the bug. Bring your laptop if you fancy hacking and questions if you want to pick brains in a friendly, supportive environment.
+* __Interest:__
