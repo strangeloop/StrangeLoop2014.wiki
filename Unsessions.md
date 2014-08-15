@@ -32,6 +32,7 @@ Unsession Template - copy this below and modify
   * Daira Hopwood ( [![Github: @daira][github-logo]](https://github.com/daira), [![Twitter: @DairaHopwood][twitter-logo]](https://twitter.com/DairaHopwood) )
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Fogus
+  * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -61,6 +62,7 @@ Unsession Template - copy this below and modify
   * Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
   * Jason Bertsche ( [![Github: @TheBizzle][github-logo]](https://github.com/TheBizzle) )
   * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
+  * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
