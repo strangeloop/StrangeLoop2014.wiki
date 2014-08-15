@@ -65,6 +65,7 @@ Unsession Template - copy this below and modify
   * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
+ * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
 
 
 <a name="docker"/>
@@ -94,7 +95,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Tony Blank ( [![Github: @tonyblank][github-logo]](https://github.com/tonyblank), [![Twitter: @thetonyblank][twitter-logo]](https://twitter.com/thetonyblank) )
 * __Description:__ I'm a developer evangelist for Context.IO, an email data API. There's been a lot of action in the email API space with some competition entering the space. I want to talk about why you'd want to build an app on top of email, how you'd do it without an API, and give an overview of all the API options out there, to give you a head start!
 * __Interest:__
-* Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
+ * Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
 
 
 <a name="topic"/>
@@ -107,11 +108,8 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
     * 3D Peripherals: Oculus, LeapMotion, and ideas like holographic projections are bringing 3d/physical views interactions into the home.
     * Machine Learning: Ayasdi is effectively an interface to machine learning algorithms, and smart visualizations of big data sets use techniques like clustering.
     * Composition and Programming: Tableau pioneered the relational view of data visualization and systems like D3, Vega, and dataflow programming connect them to concepts in programming languages. Furthermore, at last year's Strange Loop, I showed examples of how [program synthesis](http://www.infoq.com/presentations/dsl-visualization) can change how we approach each programming task.
-
-
-
 * __Interest:__
-
+ * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
