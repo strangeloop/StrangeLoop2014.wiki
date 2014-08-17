@@ -98,6 +98,8 @@ Unsession Template - copy this below and modify
 * __Description:__ How to fully leverage Functional Programming through various forms of composition, both functions and data. With examples from a Clojure-to-C compiler that I'm building. Discussion about how break problems down with an eye towards composing a solution that is correct by design.
 * __Interest:__
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
+  * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
+[![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
