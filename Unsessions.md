@@ -50,6 +50,8 @@ Unsession Template - copy this below and modify
   * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
+  * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
+
 
 
 <a name="purescript"/>
@@ -70,6 +72,7 @@ Unsession Template - copy this below and modify
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
  * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
   * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
+  * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
 
 
 <a name="docker"/>
@@ -85,6 +88,7 @@ Unsession Template - copy this below and modify
   * James Carr ( [![Github: @jamescarr][github-logo]](https://github.com/jamescarr), [![Twitter: @jamescarr][twitter-logo]](https://twitter.com/jamescarr) )
   * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
+  * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
 
 
 <a name="compositional"/>
@@ -93,6 +97,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
 * __Description:__ How to fully leverage Functional Programming through various forms of composition, both functions and data. With examples from a Clojure-to-C compiler that I'm building. Discussion about how break problems down with an eye towards composing a solution that is correct by design.
 * __Interest:__
+  * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
