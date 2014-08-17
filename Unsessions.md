@@ -121,6 +121,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Interest:__
  * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
+  * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
 
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
