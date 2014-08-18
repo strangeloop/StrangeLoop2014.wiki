@@ -141,3 +141,9 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Interest:__
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
+
+## Property-Based, Generative Testing
+
+* __Hosted by:__ Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
+* __Description:__ Pioneered by Haskell's [QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck2), this approach to testing involves writing *properties* and letting the computer generate test cases to try to find a counterexample.
+* __Interest:__
