@@ -150,5 +150,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 
 * __Hosted by:__ Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
 * __Description:__ Pioneered by Haskell's [QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck2), this approach to testing involves writing *properties* and letting the computer generate test cases to try to find a counterexample.
+  * My background: I wrote [gentest](https://github.com/graue/gentest), an implementation for JavaScript. I can speak to the challenges of designing a property-specifying DSL for JavaScript, and building shrinkable, composable generators in a dynamic language (using lazy trees, a technique borrowed from Clojure's [test.check](https://github.com/clojure/test.check)). I'm also happy to introduce generative testing with simple examples, for those who haven't seen it before.
+  * What I haven't done (yet) is use generative testing on production code. If you have, please come and share your experiences and we'll discuss!
 * __Interest:__
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
