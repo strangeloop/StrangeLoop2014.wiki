@@ -147,3 +147,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Hosted by:__ Scott Feeney ( [![Github: @graue][github-logo]](https://github.com/graue), [![Twitter: @graue][twitter-logo]](https://twitter.com/graue) )
 * __Description:__ Pioneered by Haskell's [QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck2), this approach to testing involves writing *properties* and letting the computer generate test cases to try to find a counterexample.
 * __Interest:__
+  * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
