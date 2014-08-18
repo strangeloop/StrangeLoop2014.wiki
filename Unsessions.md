@@ -51,6 +51,7 @@ Unsession Template - copy this below and modify
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
+  * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
 
 
 
@@ -108,6 +109,7 @@ Unsession Template - copy this below and modify
 * __Description:__ I'm a developer evangelist for Context.IO, an email data API. There's been a lot of action in the email API space with some competition entering the space. I want to talk about why you'd want to build an app on top of email, how you'd do it without an API, and give an overview of all the API options out there, to give you a head start!
 * __Interest:__
  * Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
+ * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
 
 
 <a name="topic"/>
@@ -124,6 +126,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
  * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
+  * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
 
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
