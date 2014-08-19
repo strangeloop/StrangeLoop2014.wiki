@@ -33,7 +33,7 @@ Unsession Template - copy this below and modify
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Fogus
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
-  
+  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )  
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -130,7 +130,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
   * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
-
+  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
@@ -156,3 +156,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Interest:__
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
+  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
