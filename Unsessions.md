@@ -93,7 +93,7 @@ Unsession Template - copy this below and modify
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
  * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
-
+  * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
 
 <a name="compositional"/>
 ## Compositional Programming 
