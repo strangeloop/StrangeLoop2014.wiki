@@ -157,3 +157,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
+  * Danielle Sucher ( [![Github: @DanielleSucher][github-logo]](https://github.com/DanielleSucher), [![Twitter: @DanielleSucher][twitter-logo]](https://twitter.com/DanielleSucher) )
