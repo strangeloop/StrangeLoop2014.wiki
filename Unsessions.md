@@ -161,3 +161,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Danielle Sucher ( [![Github: @DanielleSucher][github-logo]](https://github.com/DanielleSucher), [![Twitter: @DanielleSucher][twitter-logo]](https://twitter.com/DanielleSucher) )
   * Zach Tellman ( [![Github: @ztellman][github-logo]](https://github.com/ztellman), [![Twitter: @ztellman][twitter-logo]](https://twitter.com/ztellman) )
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
+  * Donald Ball ( [![Github: @dball][github-logo]](https://github.com/dball), [![Twitter: @donaldball][twitter-logo]](https://twitter.com/donaldball))
