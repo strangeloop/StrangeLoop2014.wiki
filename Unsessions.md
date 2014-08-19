@@ -82,7 +82,7 @@ Unsession Template - copy this below and modify
 ## CoreOS/Docker (STL Docker) 
 
 * __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
-* __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker.   
+* __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker. The architectural patterns of a large scale platform are changing. Dedicated VMs and configuration management tools are being replaced by containerization and new service management technologies like systemd. This presentation will give an overview of CoreOS' key technologies, including etcd, fleet, and docker. Come and learn how to use these new technologies to build performant, reliable, large distributed systems.   
 * __Interest:__
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
