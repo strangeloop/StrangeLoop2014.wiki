@@ -155,4 +155,4 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * What I haven't done (yet) is use generative testing on production code. If you have, please come and share your experiences and we'll discuss!
 * __Interest:__
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
-* Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
+  * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
