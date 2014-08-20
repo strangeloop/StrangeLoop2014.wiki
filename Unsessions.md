@@ -174,6 +174,6 @@ For example, the rule that dictates the following arrangements is *No two pieces
 
 ![koan](https://farm4.staticflickr.com/3895/14984591125_560b93ca41_d.jpg)
 
-This session will involve a discussion of the rules of Zendo and the forming of play groups.  Many [Looney Pyramids](http://www.looneylabs.com/looney-pyramids) will be provided, but if you have your own then you may bring them.
+This session will involve a discussion of the rules of Zendo and the forming of play groups.  Many [Looney Pyramids](http://www.looneylabs.com/looney-pyramids) will be provided, but if you have your own then please consider bringing them.  Zendo can be played with almost anything, including: Lego, playing cards, stones, a whiteboard, pictures of cats, etc.
 
 * __Interest:__
