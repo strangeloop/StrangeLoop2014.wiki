@@ -163,3 +163,17 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
   * Donald Ball ( [![Github: @dball][github-logo]](https://github.com/dball), [![Twitter: @donaldball][twitter-logo]](https://twitter.com/donaldball))
   * Kelsey Gilmore-Innis ( [![Github: @kelseyq][github-logo]](https://github.com/kelseyq), [![Twitter: @kelseyinnis][twitter-logo]](https://twitter.com/kelseyinnis))
+
+<a name="zendo"/>
+## Zendo – the scientific method in a box
+
+* __Hosted by:__ Michael Fogus ( [![Github: @fogus][github-logo]](https://github.com/fogus), [![Twitter: @fogus][twitter-logo]](https://twitter.com/fogus) )
+* __Description:__ [Zendo]() is a game of inductive logic.  One person plays the universe and creates a "rule of nature" that dictates the layout of tiny installments of crystalline pyramids.  The other players then construct their own arrangements in hopes of learning which follow the rule (marked in white) and which do not (marked in black).  Gradually the very rule is uncovered by the players in a cooperative realization of truth.
+
+For example, the rule that dictates the following arrangements is *No two pieces can touch.*
+
+![koan](https://farm4.staticflickr.com/3895/14984591125_560b93ca41_d.jpg)
+
+This session will involve a discussion of the rules of Zendo and the forming of play groups.  Many [Looney Pyramids](http://www.looneylabs.com/looney-pyramids) will be provided, but if you have your own then you may bring them.
+
+* __Interest:__
