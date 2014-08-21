@@ -185,3 +185,4 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Danielle Sucher ( [![Github: @DanielleSucher][github-logo]](https://github.com/DanielleSucher), [![Twitter: @DanielleSucher][twitter-logo]](https://twitter.com/DanielleSucher) )
   * David Turner ( [![Github: @novalis][github-logo]](https://github.com/novalis), [![Twitter: @NovalisDMT][twitter-logo]](https://twitter.com/NovalisDMT) )
+  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
