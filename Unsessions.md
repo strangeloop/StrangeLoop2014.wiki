@@ -55,7 +55,7 @@ Unsession Template - copy this below and modify
   * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
  * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
-
+  * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
 
 
 <a name="purescript"/>
@@ -97,6 +97,7 @@ Unsession Template - copy this below and modify
  * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
+  * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
 
 <a name="compositional"/>
 ## Compositional Programming 
