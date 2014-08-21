@@ -56,7 +56,7 @@ Unsession Template - copy this below and modify
  * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
-
+  * Katie Miller ( [![Github: @codemiller][github-logo]](https://github.com/codemiller), [![Twitter: @codemiller][twitter-logo]](https://twitter.com/codemiller) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
