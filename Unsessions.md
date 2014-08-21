@@ -173,7 +173,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 ## Zendo – the scientific method in a box
 
 * __Hosted by:__ Michael Fogus ( [![Github: @fogus][github-logo]](https://github.com/fogus), [![Twitter: @fogus][twitter-logo]](https://twitter.com/fogus) )
-* __Description:__ [Zendo]() is a game of inductive logic.  One person plays the universe and creates a "rule of nature" that dictates the layout of tiny installments of crystalline pyramids.  The other players then construct their own arrangements in hopes of learning which follow the rule (marked in white) and which do not (marked in black).  Gradually the very rule is uncovered by the players in a cooperative realization of truth.
+* __Description:__ [Zendo](http://en.wikipedia.org/wiki/Zendo_(game)) is a game of inductive logic.  One person plays the universe and creates a "rule of nature" that dictates the layout of tiny installments of crystalline pyramids.  The other players then construct their own arrangements in hopes of learning which follow the rule (marked in white) and which do not (marked in black).  Gradually the very rule is uncovered by the players in a cooperative realization of truth.
 
 For example, the rule that dictates the following arrangements is *No two pieces can touch.*
 
