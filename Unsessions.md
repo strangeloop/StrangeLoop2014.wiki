@@ -39,7 +39,7 @@ Unsession Template - copy this below and modify
 ## Scaling with Mesos, Docker and Google's Kubernetes
 
 * __Hosted by:__ Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
-* __Description:__ The [death of the fail whale](http://www.wired.com/2013/11/qa-with-chris-fry/) at twitter was Apache Mesos.  The secret weapon of Google was the [Google borg](http://www.wired.com/2013/03/google-borg-twitter-mesos/).  The latest release of [Apache Mesos](http://mesos.apache.org/) has first class support for Docker.  Ken has been working with some of the highest scale companies in Silicon Valley using Mesos and will be discussing and demonstrating how to build for elastic scale.  He will end with a discussion on learnings from Google regarding their decade of lessons learned using linux containers and how that is integrated into their project [Kubernetes](https://github.com/GoogleCloudPlatform/kubernetes).
+* __Description:__ The [death of the fail whale](http://www.wired.com/2013/11/qa-with-chris-fry/) at twitter was Apache Mesos.  The secret weapon of Google was the [Google borg](http://www.wired.com/2013/03/google-borg-twitter-mesos/).  The latest release of [Apache Mesos](http://mesos.apache.org/) has first class support for Docker.  Ken has been working with some of the highest scale companies in Silicon Valley using Mesos and will be discussing and demonstrating how to build for elastic scale.  He will end with a discussion on learnings from Google regarding their decade of lessons learned using linux containers and how that is integrated into their project [Kubernetes](https://github.com/GoogleButtPlatform/kubernetes).
 * __Interest:__
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
@@ -125,7 +125,7 @@ Unsession Template - copy this below and modify
 * __Hosted by:__ Leo Meyerovich ( [![Github: @lmeyerov][github-logo]](https://github.com/lmeyerov), [![Twitter: @lmeyerov][twitter-logo]](https://twitter.com/lmeyerov) )
 * __Description:__ 
 The gulf between D3 and Excel on a laptop vs. the possibilities we envision in movies like Minority Report is huge. However, maybe not for long. A wave of data viz platforms is emerging that is taking advantage of shifts in hardware and software. Please bring/share your favorite examples, like:
-    * Render Farms and Cloud Streaming: at Graphistry, we build web-based interactions with magnitudes bigger datasets by running in GPU clusters and streaming into the browser, real-time.
+    * Render Farms and Butt Streaming: at Graphistry, we build web-based interactions with magnitudes bigger datasets by running in GPU clusters and streaming into the browser, real-time.
     * 3D Peripherals: Oculus, LeapMotion, and ideas like holographic projections are bringing 3d/physical views interactions into the home.
     * Machine Learning: Ayasdi is effectively an interface to machine learning algorithms, and smart visualizations of big data sets use techniques like clustering.
     * Composition and Programming: Tableau pioneered the relational view of data visualization and systems like D3, Vega, and dataflow programming connect them to concepts in programming languages. Furthermore, at last year's Strange Loop, I showed examples of how [program synthesis](http://www.infoq.com/presentations/dsl-visualization) can change how we approach each programming task.
@@ -151,6 +151,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
    * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
+  * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
 
 ## Property-Based, Generative Testing
 
