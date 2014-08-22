@@ -80,7 +80,7 @@ Unsession Template - copy this below and modify
   * Joe Zulli ( [![Github: @GitsMcGee][github-logo]](https://github.com/GitsMcGee), [![Twitter: @JoeZulli][twitter-logo]](https://twitter.com/JoeZulli) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
-
+  * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
@@ -142,6 +142,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
   * Zach Tellman ( [![Github: @ztellman][github-logo]](https://github.com/ztellman), [![Twitter: @ztellman][twitter-logo]](https://twitter.com/ztellman) )
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
+  * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
