@@ -33,7 +33,8 @@ Unsession Template - copy this below and modify
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Fogus
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
-  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )  
+  * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
+  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )  
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -108,6 +109,7 @@ Unsession Template - copy this below and modify
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
   * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
+  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
@@ -136,6 +138,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
   * Zach Tellman ( [![Github: @ztellman][github-logo]](https://github.com/ztellman), [![Twitter: @ztellman][twitter-logo]](https://twitter.com/ztellman) )
+  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
@@ -186,3 +189,4 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Danielle Sucher ( [![Github: @DanielleSucher][github-logo]](https://github.com/DanielleSucher), [![Twitter: @DanielleSucher][twitter-logo]](https://twitter.com/DanielleSucher) )
   * David Turner ( [![Github: @novalis][github-logo]](https://github.com/novalis), [![Twitter: @NovalisDMT][twitter-logo]](https://twitter.com/NovalisDMT) )
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
+  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
