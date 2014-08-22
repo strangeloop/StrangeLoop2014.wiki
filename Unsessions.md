@@ -58,6 +58,7 @@ Unsession Template - copy this below and modify
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
   * Katie Miller ( [![Github: @codemiller][github-logo]](https://github.com/codemiller), [![Twitter: @codemiller][twitter-logo]](https://twitter.com/codemiller) )
+  * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -99,6 +100,7 @@ Unsession Template - copy this below and modify
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
+  * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
 
 <a name="compositional"/>
 ## Compositional Programming 
@@ -110,6 +112,7 @@ Unsession Template - copy this below and modify
   * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
+  * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
@@ -171,6 +174,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
   * Donald Ball ( [![Github: @dball][github-logo]](https://github.com/dball), [![Twitter: @donaldball][twitter-logo]](https://twitter.com/donaldball))
   * Kelsey Gilmore-Innis ( [![Github: @kelseyq][github-logo]](https://github.com/kelseyq), [![Twitter: @kelseyinnis][twitter-logo]](https://twitter.com/kelseyinnis))
+  * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
 
 <a name="zendo"/>
 ## Zendo – the scientific method in a box
