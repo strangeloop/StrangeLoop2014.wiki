@@ -176,6 +176,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Donald Ball ( [![Github: @dball][github-logo]](https://github.com/dball), [![Twitter: @donaldball][twitter-logo]](https://twitter.com/donaldball))
   * Kelsey Gilmore-Innis ( [![Github: @kelseyq][github-logo]](https://github.com/kelseyq), [![Twitter: @kelseyinnis][twitter-logo]](https://twitter.com/kelseyinnis))
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
+  * Leo Cassarani ( [![Github: @leocassarani][github-logo]](https://github.com/leocassarani), [![Twitter: @cassarani][twitter-logo]](https://twitter.com/cassarani) )
 
 <a name="zendo"/>
 ## Zendo – the scientific method in a box
