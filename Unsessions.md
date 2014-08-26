@@ -34,7 +34,8 @@ Unsession Template - copy this below and modify
   * Fogus
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) )
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
-  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )  
+  * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
+  * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -113,6 +114,7 @@ Unsession Template - copy this below and modify
 [![Twitter: @jspedant][twitter-logo]](https://twitter.com/jspedant) )
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
+  * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
@@ -177,6 +179,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Kelsey Gilmore-Innis ( [![Github: @kelseyq][github-logo]](https://github.com/kelseyq), [![Twitter: @kelseyinnis][twitter-logo]](https://twitter.com/kelseyinnis))
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Leo Cassarani ( [![Github: @leocassarani][github-logo]](https://github.com/leocassarani), [![Twitter: @cassarani][twitter-logo]](https://twitter.com/cassarani) )
+  * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
 
 <a name="zendo"/>
 ## Zendo – the scientific method in a box
@@ -196,3 +199,4 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * David Turner ( [![Github: @novalis][github-logo]](https://github.com/novalis), [![Twitter: @NovalisDMT][twitter-logo]](https://twitter.com/NovalisDMT) )
   * Scott Vokes ( [![Github: @silentbicycle][github-logo]](https://github.com/silentbicycle), [![Twitter: @silentbicycle][twitter-logo]](https://twitter.com/silentbicycle) )
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
+  * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
