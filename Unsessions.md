@@ -61,6 +61,7 @@ Unsession Template - copy this below and modify
   * Katie Miller ( [![Github: @codemiller][github-logo]](https://github.com/codemiller), [![Twitter: @codemiller][twitter-logo]](https://twitter.com/codemiller) )
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Joel Potischman ( [![Github: @jpotisch][github-logo]](https://github.com/jpotisch), [![Twitter: @jpotisch][twitter-logo]](https://twitter.com/jpotisch) )
+  * Morten Hindsholm ( [![Github: @hindsholm][github-logo]](https://github.com/hindsholm), [![Twitter: @hindsholm][twitter-logo]](https://twitter.com/hindsholm) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
