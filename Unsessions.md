@@ -118,6 +118,7 @@ Unsession Template - copy this below and modify
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
+  * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
@@ -205,3 +206,4 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Julia Evans ( [![Github: @jvns][github-logo]](https://github.com/jvns), [![Twitter: @b0rk][twitter-logo]](https://twitter.com/b0rk) )
+  * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
