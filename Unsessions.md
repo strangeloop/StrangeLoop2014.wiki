@@ -62,6 +62,7 @@ Unsession Template - copy this below and modify
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Joel Potischman ( [![Github: @jpotisch][github-logo]](https://github.com/jpotisch), [![Twitter: @jpotisch][twitter-logo]](https://twitter.com/jpotisch) )
   * Morten Hindsholm ( [![Github: @hindsholm][github-logo]](https://github.com/hindsholm), [![Twitter: @hindsholm][twitter-logo]](https://twitter.com/hindsholm) )
+  * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -106,6 +107,7 @@ Unsession Template - copy this below and modify
   * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Joel Potischman ( [![Github: @jpotisch][github-logo]](https://github.com/jpotisch), [![Twitter: @jpotisch][twitter-logo]](https://twitter.com/jpotisch) )
+  * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
 
 <a name="compositional"/>
 ## Compositional Programming 
@@ -151,6 +153,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Zach Tellman ( [![Github: @ztellman][github-logo]](https://github.com/ztellman), [![Twitter: @ztellman][twitter-logo]](https://twitter.com/ztellman) )
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
   * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
+  * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
@@ -187,6 +190,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Leo Cassarani ( [![Github: @leocassarani][github-logo]](https://github.com/leocassarani), [![Twitter: @cassarani][twitter-logo]](https://twitter.com/cassarani) )
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
+  * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
 
 <a name="zendo"/>
 ## Zendo – the scientific method in a box
