@@ -84,6 +84,7 @@ Unsession Template - copy this below and modify
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
+  * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
@@ -119,6 +120,7 @@ Unsession Template - copy this below and modify
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
+  * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
