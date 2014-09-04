@@ -226,3 +226,4 @@ This session will involve a discussion of the rules of Zendo and the forming of 
 * __Interest:__
  * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
  * Brian McKenna ( [![Github: @puffnfresh][github-logo]](https://github.com/puffnfresh), [![Twitter: @puffnfresh][twitter-logo]](https://twitter.com/puffnfresh) )
+  * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
