@@ -207,6 +207,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Julia Evans ( [![Github: @jvns][github-logo]](https://github.com/jvns), [![Twitter: @b0rk][twitter-logo]](https://twitter.com/b0rk) )
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
+  * Yann Schwartz ( [![Github: @abolibibelot][github-logo]](https://github.com/abolibibelot), [![Twitter: @abolibibelot][twitter-logo]](https://twitter.com/abolibibelot) )
 
 
 
