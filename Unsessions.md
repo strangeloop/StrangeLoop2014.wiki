@@ -207,3 +207,13 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Julia Evans ( [![Github: @jvns][github-logo]](https://github.com/jvns), [![Twitter: @b0rk][twitter-logo]](https://twitter.com/b0rk) )
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
+
+
+
+<a name="topic"/>
+## The Typelevel Scala Fork 
+
+* __Hosted by:__ Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
+* __Description:__ The folks at [typelevel.scala](http://typelevel.org/) are creating "a conservative fork of the Typesafe Scala compiler, with a focus on meeting the needs of the part of the Scala community which has coalesced around the Typelevel stack." [Blog post is here.](http://typelevel.org/blog/2014/09/02/typelevel-scala.html). Members of the typelevel.scala team will be at StrangeLoop, so we'll get a chance to discuss the motivation and mechanics of the effort, and perhaps even address a few of the pull requests that have already been submitted.  Note: Members of the typelevel.scala team, please feel free to replace the host and edit this description!
+* __Interest:__
+ * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
