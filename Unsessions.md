@@ -24,6 +24,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
 * __Description:__ Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
+* __Scheduled:__ New York Central, 8-9 pm
 * __Interest:__
   * Michael Hendricks( [![Github: @Anniepoo][github-logo]](https://github.com/mndrix), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/mndrix) )
   * Torbjörn Lager
@@ -42,6 +43,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
 * __Description:__ The [death of the fail whale](http://www.wired.com/2013/11/qa-with-chris-fry/) at twitter was Apache Mesos.  The secret weapon of Google was the [Google borg](http://www.wired.com/2013/03/google-borg-twitter-mesos/).  The latest release of [Apache Mesos](http://mesos.apache.org/) has first class support for Docker.  Ken has been working with some of the highest scale companies in Silicon Valley using Mesos and will be discussing and demonstrating how to build for elastic scale.  He will end with a discussion on learnings from Google regarding their decade of lessons learned using linux containers and how that is integrated into their project [Kubernetes](https://github.com/GoogleCloudPlatform/kubernetes).
+* __Scheduled:__ Illinois Central, 8-9 pm
 * __Interest:__
   * Ken Sipe ( [![Github: @kensipe][github-logo]](https://github.com/kensipe), [![Twitter: @kensipe][twitter-logo]](https://twitter.com/kensipe) )
   * Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
@@ -69,6 +71,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
 * __Description:__ This will be an informal introduction to programming for the web using the PureScript programming language. Feel free to bring along a laptop and follow along. If there's interest, this might turn into a discussion of the language, and altJS more generally.
+* __Scheduled:__ Frisco Burlington, 8-9 pm
 * __Interest:__
   * Richard Feldman ( [![Github: @rtfeldman][github-logo]](https://github.com/rtfeldman), [![Twitter: @rtfeldman][twitter-logo]](https://twitter.com/rtfeldman) )
   * vijay ( [![Github: @cvsekhar][github-logo]](https://github.com/cvsekhar), [![Twitter: @cvsekhar][twitter-logo]](https://twitter.com/cvsekhar) )
@@ -92,6 +95,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Steven Borrelli ( [![Github: @stevendborrelli][github-logo]](https://github.com/stevendborrelli), [![Twitter: @stevendborrelli][twitter-logo]](https://twitter.com/stevendborrelli) )
 * __Description:__ We'll have two members of the CoreOS team in town to discuss CoreOS and Docker. The architectural patterns of a large scale platform are changing. Dedicated VMs and configuration management tools are being replaced by containerization and new service management technologies like systemd. This presentation will give an overview of CoreOS' key technologies, including etcd, fleet, and docker. Come and learn how to use these new technologies to build performant, reliable, large distributed systems.   
+* __Scheduled:__ Illinois Central, 9-10 pm
 * __Interest:__
   * Brian Hicks ( [![Github: @BrianHicks][github-logo]](https://github.com/BrianHicks), [![Twitter: @brianhicks][twitter-logo]](https://twitter.com/brianhicks) )
   * Mark Allen ( [![Github: @mrallen1][github-logo]](https://github.com/mrallen1), [![Twitter: @bytemeorg][twitter-logo]](https://twitter.com/bytemeorg) )
@@ -114,6 +118,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
 * __Description:__ How to fully leverage Functional Programming through various forms of composition, both functions and data. With examples from a Clojure-to-C compiler that I'm building. Discussion about how break problems down with an eye towards composing a solution that is correct by design.
+* __Scheduled:__ New York Central, 9-10 pm
 * __Interest:__
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
   * Michael Ficarra ( [![Github: @michaelficarra][github-logo]](https://github.com/michaelficarra),
@@ -129,6 +134,7 @@ Unsession Template - copy this below and modify
 
 * __Hosted by:__ Tony Blank ( [![Github: @tonyblank][github-logo]](https://github.com/tonyblank), [![Twitter: @thetonyblank][twitter-logo]](https://twitter.com/thetonyblank) )
 * __Description:__ I'm a developer evangelist for Context.IO, an email data API. There's been a lot of action in the email API space with some competition entering the space. I want to talk about why you'd want to build an app on top of email, how you'd do it without an API, and give an overview of all the API options out there, to give you a head start!
+* __Scheduled:__ Frisco/Burlington, 7-8 pm
 * __Interest:__
  * Jim Duey ( [![Github: @jduey][github-logo]](https://github.com/jduey), [![Twitter: @jimduey][twitter-logo]](https://twitter.com/jimduey) )
  * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
@@ -144,6 +150,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
     * 3D Peripherals: Oculus, LeapMotion, and ideas like holographic projections are bringing 3d/physical views interactions into the home.
     * Machine Learning: Ayasdi is effectively an interface to machine learning algorithms, and smart visualizations of big data sets use techniques like clustering.
     * Composition and Programming: Tableau pioneered the relational view of data visualization and systems like D3, Vega, and dataflow programming connect them to concepts in programming languages. Furthermore, at last year's Strange Loop, I showed examples of how [program synthesis](http://www.infoq.com/presentations/dsl-visualization) can change how we approach each programming task.
+* __Scheduled:__ Frisco/Burlington, 9-10 pm
 * __Interest:__
  * Aaron VonderHaar ( [![Github: @avh4][github-logo]](https://github.com/avh4), [![Twitter: @avh4] [twitter-logo]](https://twitter.com/avh4) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
@@ -165,6 +172,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 
 * __Hosted by:__ Eleanor McHugh ( [![Github: @feyeleanor][github-logo]](https://github.com/github), [![Twitter: @feyeleanor][twitter-logo]](https://twitter.com/twitter) )
 * __Description:__ An informal session on programming in Go for those who're Go-curious but not yet had an opportunity to play as well as those who've already been bitten by the bug. Bring your laptop if you fancy hacking and questions if you want to pick brains in a friendly, supportive environment.
+* __Scheduled:__ New York Central, 7-8 pm
 * __Interest:__
  * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
@@ -178,6 +186,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
 * __Description:__ Pioneered by Haskell's [QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck2), this approach to testing involves writing *properties* and letting the computer generate test cases to try to find a counterexample.
   * My background: I wrote [gentest](https://github.com/graue/gentest), an implementation for JavaScript. I can speak to the challenges of designing a property-specifying DSL for JavaScript, and building shrinkable, composable generators in a dynamic language (using lazy trees, a technique borrowed from Clojure's [test.check](https://github.com/clojure/test.check)). I'm also happy to introduce generative testing with simple examples, for those who haven't seen it before.
   * What I haven't done (yet) is use generative testing on production code. If you have, please come and share your experiences and we'll discuss!
+* __Scheduled:__ Illinois Central, 7-8 pm
 * __Interest:__
   * Sean Cribbs ( [![Github: @seancribbs][github-logo]](https://github.com/seancribbs), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/seancribbs) ) - Representing Erlang QuickCheck (Quviq EQC)
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
@@ -205,7 +214,7 @@ For example, the rule that dictates the following arrangements is *No two pieces
 ![koan](https://farm4.staticflickr.com/3895/14984591125_560b93ca41_d.jpg)
 
 This session will involve a discussion of the rules of Zendo and the forming of play groups.  Many [Looney Pyramids](http://www.looneylabs.com/looney-pyramids) will be provided, but if you have your own then please consider bringing them.  Zendo can be played with almost anything, including: Lego, playing cards, stones, a whiteboard, pictures of cats, etc.
-
+* __Scheduled:__ Jeffersonian, 9-10 pm
 * __Interest:__
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Danielle Sucher ( [![Github: @DanielleSucher][github-logo]](https://github.com/DanielleSucher), [![Twitter: @DanielleSucher][twitter-logo]](https://twitter.com/DanielleSucher) )
@@ -226,6 +235,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
 
 * __Hosted by:__ Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
 * __Description:__ The folks at [typelevel.scala](http://typelevel.org/) are creating "a conservative fork of the Typesafe Scala compiler, with a focus on meeting the needs of the part of the Scala community which has coalesced around the Typelevel stack." [Blog post is here.](http://typelevel.org/blog/2014/09/02/typelevel-scala.html) Members of the typelevel.scala team will be at StrangeLoop, so we'll get a chance to discuss the motivation and mechanics of the effort, and perhaps even address a few of the pull requests that have already been submitted.  Note: Members of the typelevel.scala team, please feel free to replace the host and edit this description!
+* __Scheduled:__ Jeffersonian, 8-9 pm
 * __Interest:__
  * Brandon Hudgeons ( [![Github: @bhudgeons][github-logo]](https://github.com/bhudgeons), [![Twitter: @bhudgeons][twitter-logo]](https://twitter.com/bhudgeons) )
  * Brian McKenna ( [![Github: @puffnfresh][github-logo]](https://github.com/puffnfresh), [![Twitter: @puffnfresh][twitter-logo]](https://twitter.com/puffnfresh) )
