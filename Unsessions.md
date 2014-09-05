@@ -247,6 +247,6 @@ This session will involve a discussion of the rules of Zendo and the forming of 
 * __Hosted by:__  Steve Lembark -- StL Perl Mongers ( [![Github: @github][github-logo]](https://github.com/github), [![Twitter: @twitter][twitter-logo]](https://twitter.com/twitter) )
 * __Description:__ The Ethiopian Multiplication algorithm is one of the most heavily subscribed
 on RosettaCode. This session gives a brief introduction to RosettaCode, the multiplication algorithm,
-and how to transform the algorighm into functional programming.
+and how to transform the algorithm into functional programming.
 * __Scheduled:__ Jeffersonian, 7-8 pm
 * __Interest:__
