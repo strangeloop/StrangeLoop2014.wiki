@@ -241,3 +241,12 @@ This session will involve a discussion of the rules of Zendo and the forming of 
  * Brian McKenna ( [![Github: @puffnfresh][github-logo]](https://github.com/puffnfresh), [![Twitter: @puffnfresh][twitter-logo]](https://twitter.com/puffnfresh) )
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
  * Rob Norris ( [![Github: @tpolecat][github-logo]](https://github.com/tpolecat), [![Twitter: @tpolecat][twitter-logo]](https://twitter.com/tpolecat) )
+
+<a name="topic"/>
+## Multiplying Ethiopians: Transforming an algorithm from Imperative to Functional using Perl6
+* __Hosted by:__  Steve Lembark -- StL Perl Mongers ( [![Github: @github][github-logo]](https://github.com/github), [![Twitter: @twitter][twitter-logo]](https://twitter.com/twitter) )
+* __Description:__ The Ethiopian Multiplication algorithm is one of the most heavily subscribed
+on RosettaCode. This session gives a brief introduction to RosettaCode, the multiplication algorithm,
+and how to transform the algorighm into functional programming.
+* __Scheduled:__ Jeffersonian, 7-8 pm
+* __Interest:__
