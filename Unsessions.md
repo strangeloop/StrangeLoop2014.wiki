@@ -128,6 +128,7 @@ Unsession Template - copy this below and modify
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
+  * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
 
 <a name="topic"/>
 ## Building Apps on Top of Email 
@@ -202,6 +203,8 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
   * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
   * Tom Hickey ( [![Github: @thickey][github-logo]](https://github.com/thickey), [![Twitter: @tommyvulgar][twitter-logo]](https://twitter.com/tommyvulgar) )
+  * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
+
 
 <a name="zendo"/>
 ## Zendo – the scientific method in a box
@@ -227,6 +230,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
   * Yann Schwartz ( [![Github: @abolibibelot][github-logo]](https://github.com/abolibibelot), [![Twitter: @abolibibelot][twitter-logo]](https://twitter.com/abolibibelot) )
   * Tom Hickey ( [![Github: @thickey][github-logo]](https://github.com/thickey), [![Twitter: @tommyvulgar][twitter-logo]](https://twitter.com/tommyvulgar) )
+  * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
 
 
 
