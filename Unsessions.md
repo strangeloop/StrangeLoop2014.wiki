@@ -1,21 +1,12 @@
 This wiki page is for suggestions for Strange Loop 2014 "Unsessions". We work hard at Strange Loop to put on a great program but sometimes there are topics that just don't make it to the schedule. During the conference we'll have several rooms reserved for sessions planned by YOU.
 
 * When: Thursday Sept 18th, 7-10 pm (in 60 min slots)
-* Where: Union Station DoubleTree, rooms TBA
+* Where: Union Station DoubleTree, rooms below
 * Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
 
-Please add topics below and note your interest. We plan to schedule rooms and times by interest, so sessions without as much interest may not fit!
+## FINAL UNSESSION SCHEDULE HAS BEEN SET
 
-Unsession Template - copy this below and modify
-
-```markdown
-<a name="topic"/>
-## Title 
-
-* __Hosted by:__ host name ( [![Github: @github][github-logo]](https://github.com/github), [![Twitter: @twitter][twitter-logo]](https://twitter.com/twitter) )
-* __Description:__ description!
-* __Interest:__
-```
+Please don't add any more talks or change room/time assignments. The schedule is also available on the main web site and will be available in the mobile app.
 
 ## Unsessions
 
