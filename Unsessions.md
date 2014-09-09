@@ -81,6 +81,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
+  * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
