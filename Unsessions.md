@@ -30,6 +30,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Ryan Brush ( [![Github: @rbrush][github-logo]](https://github.com/rbrush), [![Twitter: @ryanbrush][twitter-logo]](https://twitter.com/ryanbrush) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
+  * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -83,6 +84,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Antony Courtney ( [![Github: @antonycourtney][github-logo]](https://github.com/antonycourtney), [![Twitter: @antonycourtney][twitter-logo]](https://twitter.com/antonycourtney) )
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
+  * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
@@ -234,6 +236,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * John Watson ( [![Github: @jkwatson][github-logo]](https://github.com/jkwatson), [![Twitter: @jkwatson][twitter-logo]](https://twitter.com/jkwatson) )
   * Dragisa Krsmanovic ( [![Github: @dragisak][github-logo]](https://github.com/dragisak), [![Twitter: @dragisak][twitter-logo]](https://twitter.com/dragisak) )
   * Chris Redinger ( [![Github: @redinger][github-logo]](https://github.com/redinger), [![Twitter: @redinger][twitter-logo]](https://twitter.com/redinger) )
+  * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
 
 
 <a name="topic"/>
