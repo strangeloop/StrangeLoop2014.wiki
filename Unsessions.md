@@ -233,6 +233,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
   * John Watson ( [![Github: @jkwatson][github-logo]](https://github.com/jkwatson), [![Twitter: @jkwatson][twitter-logo]](https://twitter.com/jkwatson) )
   * Dragisa Krsmanovic ( [![Github: @dragisak][github-logo]](https://github.com/dragisak), [![Twitter: @dragisak][twitter-logo]](https://twitter.com/dragisak) )
+  * Chris Redinger ( [![Github: @redinger][github-logo]](https://github.com/redinger), [![Twitter: @redinger][twitter-logo]](https://twitter.com/redinger) )
 
 
 <a name="topic"/>
