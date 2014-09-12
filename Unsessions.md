@@ -129,6 +129,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
   * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
 <a name="topic"/>
+
 ## Building Apps on Top of Email 
 
 * __Hosted by:__ Tony Blank ( [![Github: @tonyblank][github-logo]](https://github.com/tonyblank), [![Twitter: @thetonyblank][twitter-logo]](https://twitter.com/thetonyblank) )
