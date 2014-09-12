@@ -227,7 +227,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Yann Schwartz ( [![Github: @abolibibelot][github-logo]](https://github.com/abolibibelot), [![Twitter: @abolibibelot][twitter-logo]](https://twitter.com/abolibibelot) )
   * Tom Hickey ( [![Github: @thickey][github-logo]](https://github.com/thickey), [![Twitter: @tommyvulgar][twitter-logo]](https://twitter.com/tommyvulgar) )
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
-
+  * John Watson ( [![Github: @jkwatson][github-logo]](https://github.com/jkwatson), [![Twitter: @jkwatson][twitter-logo]](https://twitter.com/jkwatson) )
 
 
 <a name="topic"/>
