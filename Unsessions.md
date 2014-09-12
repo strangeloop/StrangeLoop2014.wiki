@@ -86,6 +86,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
   * Flávio Ribeiro ( [![Github: @flavioribeiro][github-logo]](https://github.com/flavioribeiro), [![Twitter: @flavioribeiro][twitter-logo]](https://twitter.com/flavioribeiro) )
+  * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
 
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
@@ -126,7 +127,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
-
+  * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
 <a name="topic"/>
 ## Building Apps on Top of Email 
 
