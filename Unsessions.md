@@ -86,6 +86,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
   * Flávio Ribeiro ( [![Github: @flavioribeiro][github-logo]](https://github.com/flavioribeiro), [![Twitter: @flavioribeiro][twitter-logo]](https://twitter.com/flavioribeiro) )
+
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
 
