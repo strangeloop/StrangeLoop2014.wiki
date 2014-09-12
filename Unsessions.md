@@ -159,6 +159,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Tom Hickey ( [![Github: @thickey][github-logo]](https://github.com/thickey), [![Twitter: @tommyvulgar][twitter-logo]](https://twitter.com/tommyvulgar) )
   * Gabriel Horner ( [![Github: @cldwalker][github-logo]](https://github.com/cldwalker), [![Twitter: @cldwalker][twitter-logo]](https://twitter.com/cldwalker) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
+  * John Fultz ( [![Github: @jfultz][github-logo]](https://github.com/jfultz), [![Twitter: @j_fultz][twitter-logo]](https://twitter.com/j_fultz) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
