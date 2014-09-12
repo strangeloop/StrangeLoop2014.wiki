@@ -175,6 +175,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
    * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
   * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
+  * John Watson ( [![Github: @jkwatson][github-logo]](https://github.com/jkwatson), [![Twitter: @jkwatson][twitter-logo]](https://twitter.com/jkwatson) )
 
 ## Property-Based, Generative Testing
 
