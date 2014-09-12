@@ -29,6 +29,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Nathan Stien ( [![Github: @nathanic][github-logo]](https://github.com/nathanic) )
   * Kamal Marhubi ( [![Github: @kamalmarhubi][github-logo]](https://github.com/kamalmarhubi), [![Twitter: @kamalmarhubi][twitter-logo]](https://twitter.com/kamalmarhubi) )
   * Ryan Brush ( [![Github: @rbrush][github-logo]](https://github.com/rbrush), [![Twitter: @ryanbrush][twitter-logo]](https://twitter.com/ryanbrush) )
+  * Will Byrd
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
