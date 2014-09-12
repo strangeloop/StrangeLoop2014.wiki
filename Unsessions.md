@@ -31,6 +31,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Ryan Brush ( [![Github: @rbrush][github-logo]](https://github.com/rbrush), [![Twitter: @ryanbrush][twitter-logo]](https://twitter.com/ryanbrush) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
+  * Daniel Martins ( [![Github: @danielfm][github-logo]](https://github.com/danielfm), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/danielfmt) )
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -209,6 +210,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
   * Gabriel Horner ( [![Github: @cldwalker][github-logo]](https://github.com/cldwalker), [![Twitter: @cldwalker][twitter-logo]](https://twitter.com/cldwalker) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
+  * Daniel Martins ( [![Github: @danielfm][github-logo]](https://github.com/danielfm), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/danielfmt) )
 
 
 <a name="zendo"/>
