@@ -88,7 +88,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
   * Flávio Ribeiro ( [![Github: @flavioribeiro][github-logo]](https://github.com/flavioribeiro), [![Twitter: @flavioribeiro][twitter-logo]](https://twitter.com/flavioribeiro) )
   * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
-
+  * Pamela Ocampo ( [![Github: @pamo][github-logo]](https://github.com/pamo), [![Twitter: @pmocampo][twitter-logo]](https://twitter.com/pmocampo) )
 <a name="docker"/>
 ## CoreOS/Docker (STL Docker) 
 
@@ -111,6 +111,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * David Joyner ( [![Github: @djoyner][github-logo]](https://github.com/djoyner), [![Twitter: @djoyner][twitter-logo]](https://twitter.com/djoyner) )
   * Joel Potischman ( [![Github: @jpotisch][github-logo]](https://github.com/jpotisch), [![Twitter: @jpotisch][twitter-logo]](https://twitter.com/jpotisch) )
   * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
+  * Pamela Ocampo ( [![Github: @pamo][github-logo]](https://github.com/pamo), [![Twitter: @pmocampo][twitter-logo]](https://twitter.com/pmocampo) )
 
 <a name="compositional"/>
 ## Compositional Programming 
