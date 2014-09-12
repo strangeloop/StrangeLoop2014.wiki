@@ -32,6 +32,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
   * Daniel Martins ( [![Github: @danielfm][github-logo]](https://github.com/danielfm), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/danielfmt) )
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
@@ -60,6 +61,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Joel Potischman ( [![Github: @jpotisch][github-logo]](https://github.com/jpotisch), [![Twitter: @jpotisch][twitter-logo]](https://twitter.com/jpotisch) )
   * Morten Hindsholm ( [![Github: @hindsholm][github-logo]](https://github.com/hindsholm), [![Twitter: @hindsholm][twitter-logo]](https://twitter.com/hindsholm) )
   * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
 <a name="purescript"/>
 ## PureScript Tutorial/Discussion
@@ -132,8 +134,9 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Dan Hable ( [![Github: @dhable][github-logo]](https://github.com/dhable), [![Twitter: @dhable][twitter-logo]](https://twitter.com/dhable) )
   * Daemian Mack ( [![Github: @daemianmack][github-logo]](https://github.com/daemianmack), [![Twitter: @daemianmack][twitter-logo]](https://twitter.com/daemianmack) )
   * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
-<a name="topic"/>
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
+<a name="email"/>
 ## Building Apps on Top of Email 
 
 * __Hosted by:__ Tony Blank ( [![Github: @tonyblank][github-logo]](https://github.com/tonyblank), [![Twitter: @thetonyblank][twitter-logo]](https://twitter.com/thetonyblank) )
@@ -169,6 +172,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Gabriel Horner ( [![Github: @cldwalker][github-logo]](https://github.com/cldwalker), [![Twitter: @cldwalker][twitter-logo]](https://twitter.com/cldwalker) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
   * John Fultz ( [![Github: @jfultz][github-logo]](https://github.com/jfultz), [![Twitter: @j_fultz][twitter-logo]](https://twitter.com/j_fultz) )
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
 [github-logo]: https://camo.githubusercontent.com/9d0d433864f73922ed47b777722382d7d7f8ca73/68747470733a2f2f63757468656f72792e6769746875622e696f2f7468656f7279332f696d616765732f6373732f6769746875622e706e67
 [twitter-logo]: https://g.twimg.com/twitter-bird-16x16.png
@@ -214,6 +218,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Gabriel Horner ( [![Github: @cldwalker][github-logo]](https://github.com/cldwalker), [![Twitter: @cldwalker][twitter-logo]](https://twitter.com/cldwalker) )
   * Will Byrd ( [![Github: @webyrd][github-logo]](https://github.com/webyrd), [![Twitter: @webyrd][twitter-logo]](https://twitter.com/webyrd) )
   * Daniel Martins ( [![Github: @danielfm][github-logo]](https://github.com/danielfm), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/danielfmt) )
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
 
 <a name="zendo"/>
@@ -245,6 +250,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Dragisa Krsmanovic ( [![Github: @dragisak][github-logo]](https://github.com/dragisak), [![Twitter: @dragisak][twitter-logo]](https://twitter.com/dragisak) )
   * Chris Redinger ( [![Github: @redinger][github-logo]](https://github.com/redinger), [![Twitter: @redinger][twitter-logo]](https://twitter.com/redinger) )
   * Zeeshan Lakhani ( [![Github: @zeeshanlakhani][github-logo]](https://github.com/zeeshanlakhani), [![Twitter: @zeeshanlakhani][twitter-logo]](https://twitter.com/zeeshanlakhani) )
+  * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
 
 
 <a name="topic"/>
