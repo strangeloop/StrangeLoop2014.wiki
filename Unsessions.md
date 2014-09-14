@@ -265,6 +265,7 @@ This session will involve a discussion of the rules of Zendo and the forming of 
   * Marc Saegesser ( [![Github: @marcsaegesser][github-logo]](https://github.com/marcsaegesser), [![Twitter: @marcsaegesser][twitter-logo]](https://twitter.com/marcsaegesser) )
  * Rob Norris ( [![Github: @tpolecat][github-logo]](https://github.com/tpolecat), [![Twitter: @tpolecat][twitter-logo]](https://twitter.com/tpolecat) )
   * Dragisa Krsmanovic ( [![Github: @dragisak][github-logo]](https://github.com/dragisak), [![Twitter: @dragisak][twitter-logo]](https://twitter.com/dragisak) )
+  * Erik Osheim ( [![Github: @non][github-logo]](https://github.com/non), [![Twitter: @d6][twitter-logo]](https://twitter.com/d6) )
 
 <a name="topic"/>
 ## Multiplying Ethiopians: Transforming an algorithm from Imperative to Functional using Perl6
