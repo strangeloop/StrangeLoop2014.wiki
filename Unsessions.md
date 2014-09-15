@@ -91,6 +91,7 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Flávio Ribeiro ( [![Github: @flavioribeiro][github-logo]](https://github.com/flavioribeiro), [![Twitter: @flavioribeiro][twitter-logo]](https://twitter.com/flavioribeiro) )
   * Ben Reinhart ( [![Github: @benjreinhart][github-logo]](https://github.com/benjreinhart), [![Twitter: @benjreinhart][twitter-logo]](https://twitter.com/benjreinhart) )
   * Pamela Ocampo ( [![Github: @pamo][github-logo]](https://github.com/pamo), [![Twitter: @pmocampo][twitter-logo]](https://twitter.com/pmocampo) )
+  * Ustun Ozgur ( [![Github: @ustun][github-logo]](https://github.com/ustun), [![Twitter: @ustunozgur][twitter-logo]](https://twitter.com/ustunozgur) )
 
 
 <a name="docker"/>
