@@ -62,8 +62,10 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Morten Hindsholm ( [![Github: @hindsholm][github-logo]](https://github.com/hindsholm), [![Twitter: @hindsholm][twitter-logo]](https://twitter.com/hindsholm) )
   * Ben Mabey ( [![Github: @bmabey][github-logo]](https://github.com/bmabey), [![Twitter: @bmabey][twitter-logo]](https://twitter.com/bmabey) )
   * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
-
+  * Marina Wahl ( [![Github: @mariwahl][github-logo]](https://github.com/mariwahl), [![Twitter: @byt3gl][twitter-logo]](https://twitter.com/byt3gl) )
 <a name="purescript"/>
+
+
 ## PureScript Tutorial/Discussion
 
 * __Hosted by:__ Phil Freeman ( [![Github: @paf31][github-logo]](https://github.com/paf31), [![Twitter: @paf31][twitter-logo]](https://twitter.com/paf31) )
@@ -109,7 +111,8 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Bill Bejeck ( [![Github: @bbejeck][github-logo]](https://github.com/bbejeck), [![Twitter: @bbejeck] [twitter-logo]](https://twitter.com/bbejeck) )
   * Josh Mize ( [![Github: @jgmize][github-logo]](https://github.com/jgmize), [![Twitter: @jgmize][twitter-logo]](https://twitter.com/jgmize) )
   * Sam Stokes ( [![Github: @samstokes][github-logo]](https://github.com/samstokes), [![Twitter: @samstokes][twitter-logo]](https://twitter.com/samstokes) )
- * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
+  * Marina Wahl ( [![Github: @mariwahl][github-logo]](https://github.com/mariwahl), [![Twitter: @byt3gl][twitter-logo]](https://twitter.com/byt3gl) ) 
+* Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
   * Andrea Magnorsky( [![Github: @Andrea][github-logo]](https://github.com/andrea), [![Twitter: @silverspoon][twitter-logo]](https://twitter.com/silverspoon) )
   * Daniel Yokomizo ( [![Github: @dyokomizo][github-logo]](https://github.com/dyokomizo), [![Twitter: @dyokomizo][twitter-logo]](https://twitter.com/dyokomizo) )
   * Mark Mandel ( [![Github: @markmandel][github-logo]](https://github.com/markmandel), [![Twitter: @Neurotic][twitter-logo]](https://twitter.com/neurotic) )
@@ -191,6 +194,7 @@ The gulf between D3 and Excel on a laptop vs. the possibilities we envision in m
   * Francisco Souza ( [![Github: @fsouza][github-logo]](https://github.com/fsouza), [![Twitter: @franciscosouza] [twitter-logo]](https://twitter.com/franciscosouza) ) 
   * Sean Corfield ( [![Github: @seancorfield][github-logo]](https://github.com/seancorfield), [![Twitter: @seancorfield] [twitter-logo]](https://twitter.com/seancorfield) ) 
    * Suresh Mandava ( [![Github: @sbmandava][github-logo]](https://github.com/sbmandava), [![Twitter: @seancribbs][twitter-logo]](https://twitter.com/Suresh Mandava) )
+  * Marina Wahl ( [![Github: @mariwahl][github-logo]](https://github.com/mariwahl), [![Twitter: @byt3gl][twitter-logo]](https://twitter.com/byt3gl) )
   * Kim Walta ( [![Github: @antigrl][github-logo]](https://github.com/antigrl), [![Twitter: @belovedlasher][twitter-logo]](https://twitter.com/belovedlasher) )
   * John Watson ( [![Github: @jkwatson][github-logo]](https://github.com/jkwatson), [![Twitter: @jkwatson][twitter-logo]](https://twitter.com/jkwatson) )
 
