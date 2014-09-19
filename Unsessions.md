@@ -15,6 +15,11 @@ Please don't add any more talks or change room/time assignments. The schedule is
 
 * __Hosted by:__ Anne Ogborn ( [![Github: @Anniepoo][github-logo]](https://github.com/Anniepoo), [![Twitter: @AnnieTheObscure][twitter-logo]](https://twitter.com/AnnieTheObscure) )
 * __Description:__ Whether you're a core.logician, a Prologer, or CELF-less, whether Mercury, Oz, or Excel is your language of choice, whether you're an academic or an industry programmer, we'll happily wave our arms at each other and enjoy the rare (for most of us) company of other logic programmers.!
+
+*NOTE:* The event of course is now over, but so many people found having a general logic/declarative community get together useful that there were a number of requests to organize a mailing list for attendees of the event.  So I've asked Alex to leave this page up for a week or so so that people can add their names and twitter or email contacts. During that time I'll make arrangements for there to be some sort of mail list.
+- Annie.
+
+
 * __Scheduled:__ New York Central, 8-9 pm
 * __Interest:__
   * Michael Hendricks( [![Github: @Anniepoo][github-logo]](https://github.com/mndrix), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/mndrix) )
