@@ -7,3 +7,4 @@
 ## Blogs and notes
 
 * Lea Albaugh - [Inform 7 at Strange Loop](http://www.instamatique.com/blog/inform-7-at-strange-loop/)
+
