@@ -1,7 +1,7 @@
 ## Official stuff
 
 * [Slides](https://github.com/strangeloop/StrangeLoop2014/tree/master/slides)
-* Videos (coming soon)
+* [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
 * Pictures (coming soon)
 
 ## Blogs and notes
