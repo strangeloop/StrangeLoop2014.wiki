@@ -7,4 +7,5 @@
 ## Blogs and notes
 
 * Lea Albaugh - [Inform 7 at Strange Loop](http://www.instamatique.com/blog/inform-7-at-strange-loop/)
-
+* Joshua Szmajda - [Strange Loop notes](http://loki.ws/essays/2014/09/20/strangenotes.html)
+* Paul Sanwald - [Strange Loop 2014](http://paulsanwald.com/blog/252.html)
