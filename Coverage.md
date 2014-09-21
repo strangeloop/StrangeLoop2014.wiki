@@ -2,6 +2,7 @@
 
 * [Slides](https://github.com/strangeloop/StrangeLoop2014/tree/master/slides)
 * [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
+* [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts)
 * Pictures (coming soon)
 
 ## Blogs and notes
@@ -9,3 +10,4 @@
 * Lea Albaugh - [Inform 7 at Strange Loop](http://www.instamatique.com/blog/inform-7-at-strange-loop/)
 * Joshua Szmajda - [Strange Loop notes](http://loki.ws/essays/2014/09/20/strangenotes.html)
 * Paul Sanwald - [Strange Loop 2014](http://paulsanwald.com/blog/252.html)
+* Jacob Williams - [Strange Loop 2014](http://brokensandals.net/post/98081805458/strange-loop-2014)
