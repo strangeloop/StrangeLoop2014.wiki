@@ -3,7 +3,7 @@
 * [Slides](https://github.com/strangeloop/StrangeLoop2014/tree/master/slides)
 * [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
 * [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts)
-* Pictures (coming soon)
+* Pictures by [Mike Bridge](http://twitter.com/michaelbridge)
 
 ## Blogs and notes
 
