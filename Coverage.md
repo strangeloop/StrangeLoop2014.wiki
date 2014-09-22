@@ -13,3 +13,4 @@
 * Jacob Williams - [Strange Loop 2014](http://brokensandals.net/post/98081805458/strange-loop-2014)
 * Mike Harris - [First Look at the Future OR How Seeing the Wolfram Language Reminded Me of Watching ECW](http://comp-phil.blogspot.com/2014/09/first-look-at-future-or-how-seeing.html)
 * Robert Roland - [Why going to Strange Loop was important to me](http://robertrolandorg.wordpress.com/2014/09/21/why-going-to-strange-loop-was-important-to-me/)
+* Amber Adams - [moving through a hierarchical system](http://anarchival.net/Strange-Loop/)
