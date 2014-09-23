@@ -4,6 +4,7 @@
 * [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
 * [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts)
 * Pictures by [Mike Bridge](http://twitter.com/michaelbridge)
+* Music playlist
 
 ## Blogs and notes
 
@@ -14,3 +15,6 @@
 * Mike Harris - [First Look at the Future OR How Seeing the Wolfram Language Reminded Me of Watching ECW](http://comp-phil.blogspot.com/2014/09/first-look-at-future-or-how-seeing.html)
 * Robert Roland - [Why going to Strange Loop was important to me](http://robertrolandorg.wordpress.com/2014/09/21/why-going-to-strange-loop-was-important-to-me/)
 * Amber Adams - [moving through a hierarchical system](http://anarchival.net/Strange-Loop/)
+* Esther N - [StrangeLoop 2014](https://gist.github.com/estherbester/7ea49a30ba37802a01ce)
+* Bridget Hillyer - [Strange Loop Thoughts](http://bridgetconsulting.com/?p=131)
+* Paul Snively - [Resurrection and Insurrection](http://psnively.github.io/blog/2014/09/22/resurrection-and-insurrection/)
