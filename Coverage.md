@@ -4,7 +4,7 @@
 * [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
 * [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts)
 * Pictures by [Mike Bridge](http://twitter.com/michaelbridge)
-* Music playlist
+* Music [playlist](https://github.com/strangeloop/StrangeLoop2014/wiki/Playlist)
 
 ## Blogs and notes
 
