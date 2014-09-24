@@ -20,3 +20,4 @@
 * Paul Snively - [Resurrection and Insurrection](http://psnively.github.io/blog/2014/09/22/resurrection-and-insurrection/)
 * Julia Evans - [Strange Loop 2014](http://jvns.ca/blog/2014/09/24/strange-loop-2014/)
 * Margaret Staples - [Strange Loop - You had me at "Strange"](http://deadlugosi.blogspot.com/2014/09/strange-loop-you-had-me-at-strange.html)
+* Kris Calabio - [Strange Loop 2014](http://krisc.github.io/blog/StrangeLoop2014/)
