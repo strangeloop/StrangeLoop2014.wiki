@@ -18,3 +18,5 @@
 * Esther N - [StrangeLoop 2014](https://gist.github.com/estherbester/7ea49a30ba37802a01ce)
 * Bridget Hillyer - [Strange Loop Thoughts](http://bridgetconsulting.com/?p=131)
 * Paul Snively - [Resurrection and Insurrection](http://psnively.github.io/blog/2014/09/22/resurrection-and-insurrection/)
+* Julia Evans - [Strange Loop 2014](http://jvns.ca/blog/2014/09/24/strange-loop-2014/)
+* Margaret Staples - [Strange Loop - You had me at "Strange"](http://deadlugosi.blogspot.com/2014/09/strange-loop-you-had-me-at-strange.html)
