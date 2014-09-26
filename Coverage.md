@@ -23,3 +23,4 @@
 * Kris Calabio - [Strange Loop 2014](http://krisc.github.io/blog/StrangeLoop2014/)
 * Levi Bostian - [Strange Loop 2014](http://levibostian.com/strange-loop-2014/index.html)
 * Madhumitha Viswanathan - [The week of Strange Loop](http://madhuvishy.in/posts/the-week-of-strange-loop.html)
+* Sean Corfield - [The Strange Loop 2014](http://seancorfield.github.io/blog/2014/09/25/the-strange-loop-2014/)
