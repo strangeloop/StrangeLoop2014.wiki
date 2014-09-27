@@ -26,6 +26,7 @@
 * Sean Corfield - [The Strange Loop 2014](http://seancorfield.github.io/blog/2014/09/25/the-strange-loop-2014/)
 * Chris Shaffer - [7 Talks From Strangeloop You Shouldn't Miss](http://blog.cqlcorp.com/7-talks-from-strangeloop-you-shouldnt-miss)
 * Pamela Ocampo - [Digesting Strange Loop](http://pamo.github.io/words/2014/09/26/stl-faves.html)
+* Chris Martens' [amazing travelogue](https://www.flickr.com/photos/8243148@N08/sets/72157648088517872/)
 
 ## Podcasts
 
