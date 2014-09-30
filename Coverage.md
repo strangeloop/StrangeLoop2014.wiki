@@ -28,6 +28,7 @@
 * Chris Shaffer - [7 Talks From Strangeloop You Shouldn't Miss](http://blog.cqlcorp.com/7-talks-from-strangeloop-you-shouldnt-miss)
 * Pamela Ocampo - [Digesting Strange Loop](http://pamo.github.io/words/2014/09/26/stl-faves.html)
 * Rafael de F. Ferreira - [Themes from Strange Loop 2014](http://blog.rafaelferreira.net/2014/09/themes-from-strangeloop-2014.html)
+* Anne Johnson - [Strange Loop 2014](http://feathers.io/blog/2014/08/strange-loop-2014/)
 
 ## Podcasts
 
