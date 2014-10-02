@@ -1,10 +1,10 @@
 ## Official stuff
 
 * [Slides](https://github.com/strangeloop/StrangeLoop2014/tree/master/slides)
-* [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw)
-* [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts)
+* [Videos](https://www.youtube.com/channel/UC_QIfHvN9auy2CoOdSfMWDw) by [Digital Playhouse Productions](http://www.digitalplayhouse.ca/)
+* [Transcripts](https://github.com/strangeloop/StrangeLoop2014/tree/master/transcripts) by [Norma Miller](https://twitter.com/nownorma)
 * [Pictures](https://www.flickr.com/photos/strangeloop2014/sets/) by [Mike Bridge](http://twitter.com/michaelbridge)
-* Music [playlist](https://github.com/strangeloop/StrangeLoop2014/wiki/Playlist)
+* Music [playlist](https://github.com/strangeloop/StrangeLoop2014/wiki/Playlist) by [Alex Miller](http://twitter.com/puredanger)
 
 ## Blogs and notes
 
