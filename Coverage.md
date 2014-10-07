@@ -31,6 +31,7 @@
 * Anne Johnson - [Strange Loop 2014](http://feathers.io/blog/2014/08/strange-loop-2014/)
 * Liz Rush - [StrangeLoop, Part I: Powered by JS & Opening Party](http://lizmrush.com/strangeloop-part-i-powered-by-js-opening-party/)
 * Felienne Hermans [StrangeLoop live blogs](http://www.felienne.com/archives/tag/strangeloop14)
+* Jeff Barczewski [Reflecting on Joe Armstrong's keynote, The Mess We're In](http://codewinds.com/blog/2014-10-07-strange-loop.html)
 
 ## Podcasts
 
