@@ -29,11 +29,14 @@
 * Pamela Ocampo - [Digesting Strange Loop](http://pamo.github.io/words/2014/09/26/stl-faves.html)
 * Rafael de F. Ferreira - [Themes from Strange Loop 2014](http://blog.rafaelferreira.net/2014/09/themes-from-strangeloop-2014.html)
 * Anne Johnson - [Strange Loop 2014](http://feathers.io/blog/2014/09/strange-loop-2014/)
-* Liz Rush - [StrangeLoop, Part I: Powered by JS & Opening Party](http://lizmrush.com/strangeloop-part-i-powered-by-js-opening-party/)
-* Felienne Hermans [StrangeLoop live blogs](http://www.felienne.com/archives/tag/strangeloop14)
-* Jeff Barczewski [Reflecting on Joe Armstrong's keynote, The Mess We're In](http://codewinds.com/blog/2014-10-07-strange-loop.html)
+* Liz Rush - [StrangeLoop, Part I: Powered by JS & Opening Party](http://lizmrush.com/strangeloop-part-i-powered-by-js-opening-party/), [StrangeLoop, Part II: My Favorite Talks](http://lizmrush.com/strangeloop-part-ii-my-favorite-talks/)
+* Felienne Hermans - [StrangeLoop live blogs](http://www.felienne.com/archives/tag/strangeloop14)
+* Jeff Barczewski - [Reflecting on Joe Armstrong's keynote, The Mess We're In](http://codewinds.com/blog/2014-10-07-strange-loop.html)
+* Howard Lewis Ship - [Pictures and Time Lapses](https://www.flickr.com/photos/hlship/sets/72157648131141080/)
+* Stephen Kell - [Seven deadly sins of talking about "types"](http://www.cl.cam.ac.uk/~srk31/blog/research/seven-type-sins.html)
 
 ## Podcasts
 
 * [Turing Incomplete podcast](http://turing.cool/21/)
 * [Scalawags](https://www.youtube.com/watch?v=xYZ0ZctrgTg) - [notes](https://gist.github.com/SethTisue/3168b13911f48240e6b8)
+* [dev/hell](http://devhell.info/post/2014-10-10/strange-loops-for-serial-killers/)
