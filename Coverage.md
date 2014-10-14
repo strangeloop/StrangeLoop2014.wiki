@@ -34,6 +34,7 @@
 * Jeff Barczewski - [Reflecting on Joe Armstrong's keynote, The Mess We're In](http://codewinds.com/blog/2014-10-07-strange-loop.html)
 * Howard Lewis Ship - [Pictures and Time Lapses](https://www.flickr.com/photos/hlship/sets/72157648131141080/)
 * Stephen Kell - [Seven deadly sins of talking about "types"](http://www.cl.cam.ac.uk/~srk31/blog/research/seven-type-sins.html)
+* Sharon Wong - [Strange Loop](http://blog.riviate.com/2014/10/12/strange-loop/)
 
 ## Podcasts
 
