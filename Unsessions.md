@@ -39,6 +39,8 @@ Please don't add any more talks or change room/time assignments. The schedule is
   * Daniel Martins ( [![Github: @danielfm][github-logo]](https://github.com/danielfm), [![Twitter: @mndrix][twitter-logo]](https://twitter.com/danielfmt) )
   * Aaron Olson ( [![Github: @honkfestival][github-logo]](https://github.com/honkfestival), [![Twitter: @honkfestival][twitter-logo]](https://twitter.com/honkfestival) )
   * Leif Andersen ( [![Github: @LeifAndersen][github-logo]](https://github.com/LeifAndersen), [![Twitter: @LeifAndersen][twitter-logo]](https://twitter.com/LeifAndersen) )
+  * Jason Hemann ( [![Github: @jasonhemann][github-logo]](https://github.com/jasonhemann), [![Twitter: @jhemann][twitter-logo]](https://twitter.com/jhemann) )
+
 
 <a name="mesos"/>
 ## Scaling with Mesos, Docker and Google's Kubernetes
