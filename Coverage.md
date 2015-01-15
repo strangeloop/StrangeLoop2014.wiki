@@ -35,6 +35,7 @@
 * Howard Lewis Ship - [Pictures and Time Lapses](https://www.flickr.com/photos/hlship/sets/72157648131141080/)
 * Stephen Kell - [Seven deadly sins of talking about "types"](http://www.cl.cam.ac.uk/~srk31/blog/research/seven-type-sins.html)
 * Sharon Wong - [Strange Loop](http://blog.riviate.com/2014/10/12/strange-loop/)
+* Rory Walker - [Winning the Diversity Scholarship to Strange Loop](http://rorywalker.com/post/108132504000/winning-the-diversity-scholarship-to-strange-loop)
 
 ## Podcasts
 
